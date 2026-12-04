@@ -1,0 +1,20 @@
+{
+  "name": "mailjet_rest",
+  "package": "mailjet-rest",
+  "version": "1.0.0",
+  "title": "مكتبة mailjet_rest — مكتبة mailjet_rest للغة APL للغة APL",
+  "description": "مكتبة mailjet_rest للغة APL. كلمات عربية للغة APL تلف حزمة mailjet_rest.",
+  "entry": "mailjet_rest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mailjet-rest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mailjet_rest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mailjet_rest"
+}
