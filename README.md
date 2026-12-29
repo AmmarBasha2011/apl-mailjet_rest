@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة mailjet_rest للغة APL
 
 مكتبة mailjet_rest للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mailjet_rest`.
